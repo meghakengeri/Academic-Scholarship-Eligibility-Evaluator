@@ -1,0 +1,8 @@
+{
+  "name": "Academic Scholarship Eligibility Evaluator",
+  "description": "Student document vault, live Google scholarship requirement search, eligibility evaluator, and complete Java micro-project source suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
